@@ -299,6 +299,97 @@ table.plain{width:100%;border-collapse:collapse;font-size:18px;margin-top:10px}
   #toc,#zoom,#help,#footer{display:none!important}
   .board{display:none!important}
 }
+/* ===== 2026-11 起的默认页头：标题高亮是品牌蓝实色块加白字，步骤带压扁并离标题更远 ===== */
+.slide-title{line-height:1.35}
+.slide-title em,.cover .slide-title em{font-style:normal;color:#fff;background:var(--brand-primary);padding:2px 16px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.band{margin-top:34px;gap:14px}
+.band span{height:40px;font-size:19px;border-radius:10px}
+/* mono：全篇只用品牌蓝一种强调色（分享类默认），在 #stage 上加 class="mono" */
+.mono .band span.on1,.mono .band span.on2,.mono .band span.on3{background:var(--brand-primary);color:#fff;border-color:var(--brand-primary)}
+.mono .vt.v1,.mono .vt.v2,.mono .vt.v3{border-left-color:var(--brand-light)}
+.mono .steps3 .chip.now{background:var(--brand-bg);color:var(--brand-light)}
+.mono .steps3 .stephead.g{color:#fff}
+.mono .wm{border-color:rgba(234,236,239,.3);color:var(--text-primary);background:var(--bg-elevated)}
+
+/* ===== 分享类页面（2026-11-18 智能K线创新分享定稿）：写法见 references/deck-engine.md 第 2.3 节 ===== */
+.phone.light{border-color:#3a404a;filter:saturate(.75) brightness(.92)}
+.phone .spot{position:absolute;inset:0;width:100%;height:100%}
+/* 封面：创新点 chip、团队名 */
+.cchips{margin-top:30px;display:flex;gap:14px}
+.cchips span{font-size:26px;font-weight:900;padding:10px 22px;border-radius:999px;border:2px solid var(--brand-primary);background:rgba(43,106,255,.12)}
+.cchips span b{color:var(--brand-light);margin-right:8px;font-family:var(--font-display)}
+.cover .team{position:absolute;right:112px;top:56px;padding:10px 24px;border-radius:999px;border:1px solid var(--border-emphasis);background:var(--bg-card);font-size:24px;font-weight:900}
+/* 三问起点页 */
+.tl.q3{margin-top:40px;background:var(--bg-card);border:1px solid var(--border-card);border-radius:24px;padding:40px 50px 30px}
+.tl.q3 svg{width:100%;height:auto;display:block}
+.answer{margin-top:34px;text-align:center;padding:26px;border-radius:20px;background:linear-gradient(90deg,rgba(43,106,255,.30),rgba(43,106,255,.08));border:1px solid rgba(43,106,255,.6);font-size:36px;font-weight:900}
+/* 创新点聚光灯页 */
+.viz{display:flex;align-items:center;justify-content:space-between;margin-top:30px;gap:24px}
+.oldcol{display:flex;flex-direction:column;align-items:center;width:230px}
+.otag{font-size:22px;font-weight:900;color:#9aa3af;padding:6px 16px;border-radius:999px;border:1px solid var(--border-emphasis);margin-bottom:14px}
+.pw.o2{width:200px;height:433px}.pw.o2 .phone{transform:scale(.513)}
+.ocap{margin-top:14px;font-size:26px;font-weight:900;color:#9aa3af;white-space:nowrap}
+.bigar{font-size:80px;color:#3a404a;font-weight:900}
+.ours2{display:flex;gap:30px}
+.pw.k{width:296px;height:641px}.pw.k .phone{transform:scale(.759);border-color:var(--brand-primary)}
+.pw.k2{width:310px;height:671px}.pw.k2 .phone{transform:scale(.795);border-color:var(--brand-primary)}
+.pcap2{text-align:center;margin-top:12px;font-size:24px;font-weight:900;color:var(--brand-light)}
+.labs{display:flex;flex-direction:column;gap:30px;width:500px}
+.lb2{display:flex;align-items:center;gap:18px}
+.lb2 .n{flex:0 0 52px;height:52px;border-radius:50%;background:var(--brand-primary);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:28px;font-weight:800}
+.lb2 .t{font-size:32px;font-weight:900;line-height:1.3;white-space:nowrap}
+/* 苹果式对比页 */
+.vs4{display:grid;grid-template-columns:270px repeat(3,1fr) 1.25fr;margin-top:18px;align-items:end}
+.vs4 .hd{display:flex;flex-direction:column;align-items:center;padding-bottom:14px}
+.vs4 .hd .nm{margin-top:10px;font-size:25px;font-weight:900;white-space:nowrap}
+.pw.c{width:84px;height:182px}.pw.c .phone{transform:scale(.215);border-width:8px}
+.pw.cu{width:104px;height:225px}.pw.cu .phone{transform:scale(.267);border-color:var(--brand-primary);border-width:8px}
+.vs4 .usbg{background:rgba(43,106,255,.12);border-left:2px solid var(--brand-primary);border-right:2px solid var(--brand-primary)}
+.vs4 .hd.us{border-top:2px solid var(--brand-primary);border-radius:22px 22px 0 0;padding-top:18px}
+.vs4 .rw{height:86px;display:flex;align-items:center;justify-content:center;border-top:1px solid var(--border-card);gap:14px}
+.vs4 .rw.last.usbg{border-bottom:2px solid var(--brand-primary);border-radius:0 0 22px 22px}
+.vs4 .ft{justify-content:flex-start;font-size:26px;font-weight:900;white-space:nowrap}
+.vs4 .ft svg{flex:0 0 38px}
+.ic{width:44px;height:44px;flex:0 0 44px}
+.vs4 .cap{font-size:22px;font-weight:800}
+.vs4 .cap.mute{color:#8f97a3}
+.dash{font-size:40px;color:#5e6673;font-weight:900;line-height:1}
+.legend2{margin-top:10px;font-size:20px;font-weight:700;color:#9aa3af;display:flex;gap:26px}
+/* 效果环形页 */
+.wins{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;margin-top:44px}
+.win{background:var(--bg-card);border:1px solid var(--border-card);border-radius:22px;padding:36px;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:520px}
+.win.hot{border:2px solid var(--brand-primary);background:rgba(43,106,255,.10)}
+.ring{position:relative;width:300px;height:300px}
+.ring svg{width:300px;height:300px;transform:rotate(-90deg)}
+.ring .rv{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:64px;font-weight:800}
+.win .l{margin-top:30px;font-size:34px;font-weight:900;line-height:1.3}
+.win .s{margin-top:10px;font-size:24px;font-weight:700}
+.badge3{width:300px;height:300px;border-radius:50%;border:10px solid var(--brand-primary);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.badge3 b{font-family:var(--font-display);font-size:96px;line-height:1}
+.badge3 span{margin-top:10px;font-size:26px;font-weight:900;color:var(--brand-light)}
+
+/* ===== 固定配色（2026-11-18 定，见 SKILL.md 第 3.0 节）：强调色只有品牌蓝。金、三色步骤带、按期配色全部作废，本块必须留在 style 的最后 ===== */
+.gold,.bignum .v,.bignum .v.gold,.values b,.shotcard p em,.matrix td.partial{color:var(--brand-light)}
+.events .n{background:var(--brand-primary);color:#fff}
+.card.hot .label{background:var(--brand-bg);color:var(--brand-light)}
+.band span.on1,.band span.on2,.band span.on3{background:var(--brand-primary);color:#fff;border-color:var(--brand-primary)}
+.vt,.vt.v1,.vt.v2,.vt.v3{border-left-color:var(--brand-light)}
+.steps3 .chip.now{background:var(--brand-bg);color:var(--brand-light)}
+.steps3 .stephead.g{color:#fff}
+.valcol.c1 h3,.valcol.c2 h3,.valcol.c3 h3{background:var(--brand-primary);color:#fff}
+.rm .tl span.g,.rm .tl span.b,.rm .tl span.y,.gantt .lab.g,.gantt .lab.b,.gantt .lab.y{color:var(--brand-light)}
+.gantt .bar.g{background:rgba(43,106,255,.30);border:2px solid var(--brand-primary)}
+.gantt .bar.b{background:rgba(43,106,255,.16);border:2px solid rgba(91,143,255,.7)}
+.gantt .bar.y{background:rgba(43,106,255,.06);border:2px solid rgba(91,143,255,.4)}
+.legend .p1{background:var(--brand-primary);color:#fff}
+.legend .p2{background:rgba(43,106,255,.30);color:#fff}
+.legend .p3{background:rgba(43,106,255,.10);color:var(--brand-light)}
+.wm{border-color:rgba(234,236,239,.3);color:var(--text-primary);background:var(--bg-elevated)}
+.ph,.phone{position:relative}
+.ring{position:absolute;border:3px solid #5B8FFF;border-radius:12px;box-shadow:0 0 0 5px rgba(43,106,255,.28),0 0 24px rgba(43,106,255,.6);pointer-events:none}
+.arch .m.p1{background:var(--brand-primary);color:#fff;border-color:var(--brand-primary)}
+.arch .m.p2{background:rgba(43,106,255,.30);color:#fff;border-color:rgba(91,143,255,.7)}
+.arch .m.p3{background:rgba(43,106,255,.10);color:var(--brand-light);border-color:rgba(91,143,255,.4)}
 </style>
 </head>
 <body>
@@ -444,9 +535,9 @@ table.plain{width:100%;border-collapse:collapse;font-size:18px;margin-top:10px}
         <path d="M60 350 C 200 345, 300 340, 420 330 S 560 300, 640 260 S 760 150, 820 110 S 920 40, 980 30 L 980 380 L 60 380 Z" fill="url(#g)"/>
         <path d="M60 350 C 200 345, 300 340, 420 330 S 560 300, 640 260 S 760 150, 820 110 S 920 40, 980 30" fill="none" stroke="#5B8FFF" stroke-width="4"/>
         <g font-family="DIN Alternate, Barlow, sans-serif" font-size="20" font-weight="800">
-          <circle cx="420" cy="330" r="16" fill="#F0B90B"/><text x="420" y="337" text-anchor="middle" fill="#0B0E11">1</text>
-          <circle cx="640" cy="260" r="16" fill="#F0B90B"/><text x="640" y="267" text-anchor="middle" fill="#0B0E11">2</text>
-          <circle cx="820" cy="110" r="16" fill="#F0B90B"/><text x="820" y="117" text-anchor="middle" fill="#0B0E11">3</text>
+          <circle cx="420" cy="330" r="16" fill="#5B8FFF"/><text x="420" y="337" text-anchor="middle" fill="#0B0E11">1</text>
+          <circle cx="640" cy="260" r="16" fill="#5B8FFF"/><text x="640" y="267" text-anchor="middle" fill="#0B0E11">2</text>
+          <circle cx="820" cy="110" r="16" fill="#5B8FFF"/><text x="820" y="117" text-anchor="middle" fill="#0B0E11">3</text>
         </g>
         <g fill="#EAECEF" font-size="18" font-family="sans-serif"><text x="60" y="405">起点月</text><text x="940" y="405">最近月</text><text x="20" y="35">指标</text></g>
       </svg>
@@ -487,47 +578,56 @@ table.plain{width:100%;border-collapse:collapse;font-size:18px;margin-top:10px}
   </div>
 </section>
 
-<!-- 附录从这里往后：矩阵、架构 chip、全表。附录页加 class appendix，允许 kicker 和 src -->
-<section class="slide appendix" data-seconds="0" data-title="附 1 · 矩阵">
-  <div class="kicker">附录 · 弹药页 1</div>
-  <h1 class="slide-title">六件基础件，三家都有，<em>我们这一列还是空的</em></h1>
-  <div class="visual">
-    <table class="matrix">
-      <thead><tr><th>基础件</th><th class="us">MEXC</th><th>竞品 A</th><th>竞品 B</th><th>竞品 C</th><th>竞品 D</th></tr></thead>
-      <tbody>
-        <tr><td>功能一</td><td class="no us">✕</td><td class="ok">✓</td><td class="ok">✓</td><td class="partial">△</td><td class="ok">✓</td></tr>
-        <tr><td>功能二</td><td class="no us">✕</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="unknown">?</td></tr>
-        <tr><td>功能三</td><td class="no us">✕</td><td class="ok">✓</td><td class="partial">△</td><td class="ok">✓</td><td class="ok">✓</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="src">✓ 官方资料或真机已确认 · △ 有但比例未公开 · ? 本轮未确认，不表示没有 · ✕ 确认没有 · 核对日期 2026-10-21</div>
+<!-- 分享类页面（培训会、工作坊上分享一件做成的事）：封面加 .cchips 和 .team；全篇在 #stage 上加 class="mono"。骨架见 references/storyboard.md 分享类 -->
+<section class="slide" data-seconds="40" data-title="三问起点页（分享类）">
+  <h1 class="slide-title">用户在这个场景里，<em>心里只有三个问题</em></h1>
+  <div class="band"><span class="on1">一、出发点</span><span class="">二、三个创新点</span><span class="">三、比一比和效果</span></div>
+  <div class="tl q3"><svg viewBox="0 0 1640 470" font-family="PingFang SC,Noto Sans CJK SC,sans-serif">
+ <rect x="250" y="40" width="330" height="340" rx="10" fill="rgba(0,184,122,.10)"/>
+ <path d="M30 330 C110 320 170 340 250 322 L320 250 L400 170 L470 130 L580 115 C680 120 780 150 880 160 S1000 150 1060 148" fill="none" stroke="#EAECEF" stroke-width="6" stroke-linecap="round"/>
+ <line x1="1060" y1="30" x2="1060" y2="400" stroke="#5B8FFF" stroke-width="2"/><circle cx="1060" cy="148" r="12" fill="#2B6AFF"/>
+ <path d="M1060 148 C1180 140 1300 110 1420 95 S1560 80 1620 70" fill="none" stroke="#5B8FFF" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round"/>
+ <text x="415" y="440" text-anchor="middle" fill="#848E9C" font-size="26" font-weight="800">过去</text><text x="1060" y="440" text-anchor="middle" fill="#7FA6FF" font-size="26" font-weight="800">现在</text><text x="1400" y="440" text-anchor="middle" fill="#848E9C" font-size="26" font-weight="800">未来</text>
+ <g font-size="34" font-weight="900">
+  <rect x="270" y="0" width="290" height="70" rx="35" fill="#242830" stroke="#3A404A" stroke-width="2"/><text x="415" y="47" text-anchor="middle" fill="#EAECEF">过去的问题？</text>
+  <rect x="890" y="200" width="340" height="70" rx="35" fill="#2B6AFF"/><text x="1060" y="247" text-anchor="middle" fill="#fff">现在的问题？</text>
+  <rect x="1250" y="0" width="300" height="70" rx="35" fill="#242830" stroke="#3A404A" stroke-width="2"/><text x="1400" y="47" text-anchor="middle" fill="#EAECEF">未来的问题？</text>
+ </g></svg></div>
+  <div class="answer">我们要做的，就是让产品自己回答这三个问题</div>
 </section>
 
-<section class="slide appendix" data-seconds="0" data-title="附 2 · 产品架构">
-  <div class="kicker">附录 · 弹药页 2</div>
-  <h1 class="slide-title">产品架构：<em>五层 N 个模块</em></h1>
-  <div class="legend"><span class="p1">一期 N 个</span><span class="p2">二期 N 个</span><span class="p3">三期 N 个</span></div>
-  <div class="arch">
-    <div class="ly"><b>转化层<small>把看变成做</small></b><div class="ms"><span class="m p1">模块</span><span class="m p1">模块</span><span class="m p3">模块</span></div></div>
-    <div class="ly"><b>分发层<small>送到用户在看的位置</small></b><div class="ms"><span class="m p1">模块</span><span class="m p2">模块</span><span class="m p2">模块</span></div></div>
-    <div class="ly"><b>内容层<small>一笔交易变成一张卡</small></b><div class="ms"><span class="m p1">模块</span><span class="m p1">模块</span><span class="m p2">模块</span></div></div>
-    <div class="ly"><b>数据层<small>只认订单和事件</small></b><div class="ms"><span class="m p1">模块</span><span class="m p1">模块</span><span class="m p1">模块</span></div></div>
+<section class="slide" data-seconds="45" data-title="创新点聚光灯页（分享类）">
+  <h1 class="slide-title">创新点 01｜X 不再是 A，<em>而是 B</em></h1>
+  <div class="band"><span class="">一、出发点</span><span class="on2">二、三个创新点</span><span class="">三、比一比和效果</span></div>
+  <div class="viz">
+    <div class="oldcol"><div class="otag">常见做法</div><div class="pw o2"><div class="phone light"><div class="placeholder">390×844 真机或设计稿整帧</div></div></div><div class="ocap">四到七个字</div></div>
+    <div class="bigar">›</div>
+    <div class="ours2">
+      <div><div class="pw k"><div class="phone"><div class="placeholder">390×844 真机或设计稿整帧</div><svg class="spot" viewBox="0 0 390 844" preserveAspectRatio="none"><path d="M0 0H390V844H0ZM298 551h60v60h-60Z" fill="rgba(0,0,0,.6)" fill-rule="evenodd"/><rect x="298" y="551" width="60" height="60" rx="8" fill="none" stroke="#5B8FFF" stroke-width="2.5"/><circle cx="320" cy="573" r="17" fill="#2B6AFF"/><text x="320" y="580" text-anchor="middle" fill="#fff" font-size="20" font-weight="900" font-family="DIN Alternate,Barlow,sans-serif">1</text></svg></div></div><div class="pcap2">入口页</div></div>
+      <div><div class="pw k"><div class="phone"><div class="placeholder">390×844 真机或设计稿整帧</div><svg class="spot" viewBox="0 0 390 844" preserveAspectRatio="none"><path d="M0 0H390V844H0ZM4 106h382v346h-382ZM4 458h382v380h-382Z" fill="rgba(0,0,0,.6)" fill-rule="evenodd"/><rect x="4" y="106" width="382" height="346" rx="8" fill="none" stroke="#5B8FFF" stroke-width="2.5"/><circle cx="26" cy="128" r="17" fill="#2B6AFF"/><text x="26" y="135" text-anchor="middle" fill="#fff" font-size="20" font-weight="900" font-family="DIN Alternate,Barlow,sans-serif">2</text><rect x="4" y="458" width="382" height="380" rx="8" fill="none" stroke="#5B8FFF" stroke-width="2.5"/><circle cx="26" cy="480" r="17" fill="#2B6AFF"/><text x="26" y="487" text-anchor="middle" fill="#fff" font-size="20" font-weight="900" font-family="DIN Alternate,Barlow,sans-serif">3</text></svg></div></div><div class="pcap2">我们的界面</div></div>
+    </div>
+    <div class="labs"><div class="lb2"><span class="n">1</span><span class="t">一行短句，十二字以内</span></div><div class="lb2"><span class="n">2</span><span class="t">和圈的区域是同一件事</span></div><div class="lb2"><span class="n">3</span><span class="t">三条以内</span></div></div>
   </div>
 </section>
 
-<section class="slide appendix" data-seconds="0" data-title="附 3 · 全表">
-  <div class="kicker">附录 · 弹药页 3</div>
-  <h1 class="slide-title">各家的做法与时间线</h1>
-  <table class="plain">
-    <thead><tr><th>平台</th><th>时间</th><th>做法</th><th>来源</th></tr></thead>
-    <tbody>
-      <tr><td>竞品 A</td><td>2026-03 内测，2026-10 全量</td><td>一句</td><td>官网、公告、真机</td></tr>
-      <tr><td>竞品 B</td><td>2026-03</td><td>一句</td><td></td></tr>
-    </tbody>
-  </table>
-  <div class="src">全表和口径的来源写在这里，正文页不写</div>
+<section class="slide" data-seconds="60" data-title="苹果式对比页（分享类）">
+  <h1 class="slide-title">放在一起比，<em>标题只讲我们强在哪</em></h1>
+  <div class="band"><span class="">一、出发点</span><span class="">二、三个创新点</span><span class="on3">三、比一比和效果</span></div>
+  <div class="vs4"><div></div><div class="hd"><div class="pw c"><div class="phone light"><div class="placeholder">390×844 真机或设计稿整帧</div></div></div><div class="nm">竞品 A</div></div><div class="hd"><div class="pw c"><div class="phone light"><div class="placeholder">390×844 真机或设计稿整帧</div></div></div><div class="nm">竞品 B</div></div><div class="hd"><div class="pw c"><div class="phone light"><div class="placeholder">390×844 真机或设计稿整帧</div></div></div><div class="nm">竞品 C</div></div><div class="hd us usbg"><div class="pw cu"><div class="phone"><div class="placeholder">390×844 真机或设计稿整帧</div></div></div><div class="nm">我们的产品</div></div><div class="rw ft"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#7FA6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg><span>能力一（我们最强的）</span></div><div class="rw"><div class="dash">—</div></div><div class="rw"><div class="dash">—</div></div><div class="rw"><div class="dash">—</div></div><div class="rw usbg"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2B6AFF"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="cap">短标签</div></div><div class="rw ft"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#7FA6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg><span>能力二</span></div><div class="rw"><div class="dash">—</div></div><div class="rw"><div class="dash">—</div></div><div class="rw"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="#7d8592" stroke-width="2"/><path d="M12 2a10 10 0 0 1 0 20z" fill="#7d8592"/></svg><div class="cap mute">有相近的</div></div><div class="rw usbg"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2B6AFF"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="cap">短标签</div></div><div class="rw ft"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#7FA6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg><span>能力三</span></div><div class="rw"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="#7d8592" stroke-width="2"/><path d="M12 2a10 10 0 0 1 0 20z" fill="#7d8592"/></svg><div class="cap mute">相近做法</div></div><div class="rw"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="#7d8592" stroke-width="2"/><path d="M12 2a10 10 0 0 1 0 20z" fill="#7d8592"/></svg><div class="cap mute">相近做法</div></div><div class="rw"><div class="dash">—</div></div><div class="rw usbg"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2B6AFF"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="cap">短标签</div></div><div class="rw ft"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#7FA6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg><span>能力四</span></div><div class="rw"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="#7d8592" stroke-width="2"/><path d="M12 2a10 10 0 0 1 0 20z" fill="#7d8592"/></svg><div class="cap mute">相近做法</div></div><div class="rw"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="#7d8592" stroke-width="2"/><path d="M12 2a10 10 0 0 1 0 20z" fill="#7d8592"/></svg><div class="cap mute">相近做法</div></div><div class="rw"><div class="dash">—</div></div><div class="rw usbg"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2B6AFF"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="cap">短标签</div></div><div class="rw ft"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#7FA6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></svg><span>别家有、我们没有的</span></div><div class="rw last"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#8f97a3"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#0B0E11" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="cap mute">他们的做法</div></div><div class="rw last"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#8f97a3"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#0B0E11" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="cap mute">他们的做法</div></div><div class="rw last"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#8f97a3"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#0B0E11" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="cap mute">他们的做法</div></div><div class="rw usbg last"><div class="dash">—</div><div class="cap mute">照实写</div></div></div>
+  <div class="legend2"><span>● 有</span><span>◐ 有相近能力</span><span>— 没有</span><span>实测日期</span></div>
 </section>
+
+<section class="slide" data-seconds="40" data-title="效果环形页（分享类）">
+  <h1 class="slide-title">用户买账：<em>一句效果</em></h1>
+  <div class="band"><span class="">一、出发点</span><span class="">二、三个创新点</span><span class="on3">三、比一比和效果</span></div>
+  <div class="wins">
+    <div class="win hot"><div class="ring"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="130" stroke="#262a33" stroke-width="22" fill="none"/><circle cx="150" cy="150" r="130" stroke="#2B6AFF" stroke-width="22" fill="none" stroke-linecap="round" stroke-dasharray="174.8 816.8"/></svg><div class="rv">21.4%</div></div><div class="l">第一个率<br>说的是什么</div><div class="s">口径一句</div></div>
+    <div class="win"><div class="ring"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="130" stroke="#262a33" stroke-width="22" fill="none"/><circle cx="150" cy="150" r="130" stroke="#2B6AFF" stroke-width="22" fill="none" stroke-linecap="round" stroke-dasharray="455.0 816.8"/></svg><div class="rv">55.7%</div></div><div class="l">第二个率<br>说的是什么</div><div class="s">说明一句</div></div>
+    <div class="win"><div class="badge3"><b>3.0</b><span>已上线</span></div><div class="l">正在做的事</div><div class="s">实验进行中</div></div>
+  </div>
+</section>
+
+<!-- 默认不做附录（SKILL.md 第 3.0.1 节）。用户明确要时才加 <section class="slide appendix">，最多三页，样式 .matrix / .arch / .legend 还在 -->
 
 <div id="footer"><span id="deckName"></span><span><b id="pageNo"></b><span id="timing"> · 本页 <b id="secs"></b> 秒 · <span id="clock">0:00</span></span></span></div>
 </div>
